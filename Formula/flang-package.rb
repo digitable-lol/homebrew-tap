@@ -1,28 +1,28 @@
 class FlangPackage < Formula
   desc "Verifiable programming language that prints programs into ten languages"
   homepage "https://github.com/digitable-lol/flang"
-  version "0.7.40"
+  version "0.7.41"
   license "BSD-2-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.40/flang-package-0.7.40-macos-arm64.tar.gz"
-      sha256 "8120d13fbade92729ffad8902a91d635e6000a85b8ee1ab3f2326493987c0ac5"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-macos-arm64.tar.gz"
+      sha256 "703765c514d07fabdb7ff82b54bc181ae2e2336ba034a4277eca2657b6993c02"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.40/flang-package-0.7.40-macos-x86_64.tar.gz"
-      sha256 "c1e57c1de39816354e5924c2b775933e2c83a89b576e6559c601614b56d5db2b"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-macos-x86_64.tar.gz"
+      sha256 "1e899a531fc47c9307b13e6835defab47396d7721f07ba40e4b2ec36fe06913f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.40/flang-package-0.7.40-linux-aarch64.tar.gz"
-      sha256 "55f17e3c792d3a608baaa4621afce4775ba75ce79e8b55e93a9f3e41fded916b"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-linux-aarch64.tar.gz"
+      sha256 "27718210058e0c5bd2cdba9b4affa2a3c027af80c584237b8d76daa04c335746"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.40/flang-package-0.7.40-linux-x86_64.tar.gz"
-      sha256 "31f166099c885a3e62c49e0736230d8dfe1e845acab5fde81d9fd7232b314551"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-linux-x86_64.tar.gz"
+      sha256 "cccf8899f246ae524115f6536850c8172646a0b2391fa7206880805b0c49662e"
     end
   end
 
