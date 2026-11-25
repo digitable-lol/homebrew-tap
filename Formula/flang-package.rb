@@ -1,28 +1,28 @@
 class FlangPackage < Formula
   desc "Verifiable programming language that prints programs into ten languages"
   homepage "https://github.com/digitable-lol/flang"
-  version "0.7.41"
+  version "0.8.0"
   license "BSD-2-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-macos-arm64.tar.gz"
-      sha256 "703765c514d07fabdb7ff82b54bc181ae2e2336ba034a4277eca2657b6993c02"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.8.0/flang-package-0.8.0-macos-arm64.tar.gz"
+      sha256 "84270fc3f4de4c6dfb1c1b14faa0955d93618f28b101dd5eea323f3daf5098b2"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-macos-x86_64.tar.gz"
-      sha256 "1e899a531fc47c9307b13e6835defab47396d7721f07ba40e4b2ec36fe06913f"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.8.0/flang-package-0.8.0-macos-x86_64.tar.gz"
+      sha256 "38ec9cdc9e8de18709fef1763c8a3a084856addaac6d6f0bb1c3d9149341dbec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-linux-aarch64.tar.gz"
-      sha256 "27718210058e0c5bd2cdba9b4affa2a3c027af80c584237b8d76daa04c335746"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.8.0/flang-package-0.8.0-linux-aarch64.tar.gz"
+      sha256 "da4e4434610cf732c8a02ca1e649edbc255a8e742ce95ff77c738c27cc5c61a8"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.7.41/flang-package-0.7.41-linux-x86_64.tar.gz"
-      sha256 "cccf8899f246ae524115f6536850c8172646a0b2391fa7206880805b0c49662e"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.8.0/flang-package-0.8.0-linux-x86_64.tar.gz"
+      sha256 "20148d00d8d951c7a496508350d2c86bb112d80caa255cc70106da3db68fdf3d"
     end
   end
 
@@ -74,7 +74,7 @@ class FlangPackage < Formula
         если а больше б то а иначе б
     FLANG
     proved = shell_output("#{bin}/flang check larger.flang --proof 2>&1")
-    refute_match "сверщика нет", proved
-    assert_match "независимо, сверщиком", proved
+    refute_match "программа checker не найдена", proved
+    assert_match "независимая проверка повторила 1 из 1", proved
   end
 end
