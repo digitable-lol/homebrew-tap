@@ -1,28 +1,28 @@
 class FlangPackage < Formula
   desc "Verifiable programming language that prints programs into ten languages"
   homepage "https://github.com/digitable-lol/flang"
-  version "0.9.5"
+  version "0.9.6"
   license "BSD-2-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.9.5/flang-package-0.9.5-macos-arm64.tar.gz"
-      sha256 "d03ea53b17efb1975c1a9c523dbefea428a3ef172adc1799fa3a3de03ccaec98"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.9.6/flang-package-0.9.6-macos-arm64.tar.gz"
+      sha256 "a1ee9cce6270378dedc4a1b48ff6efe644f53ec16fc39df4066eafbfaf699b15"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.9.5/flang-package-0.9.5-macos-x86_64.tar.gz"
-      sha256 "47c9991ad4adb52ffc6a268b87aa12932324d5a44361e893310f02393a40bf57"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.9.6/flang-package-0.9.6-macos-x86_64.tar.gz"
+      sha256 "80d9e41694bd3ff522933bdbfcdfaae7aacfbb127299afb845e301f1c8d604b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.9.5/flang-package-0.9.5-linux-aarch64.tar.gz"
-      sha256 "0352aaa7fb860d5809042e467e0946a8ac1cab3da714442fcbb89bf6243ee71c"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.9.6/flang-package-0.9.6-linux-aarch64.tar.gz"
+      sha256 "a48be6d695f7eed956affd297066eacab7625710f5d60d32e36ec444092f2e23"
     end
     on_intel do
-      url "https://github.com/digitable-lol/flang/releases/download/v0.9.5/flang-package-0.9.5-linux-x86_64.tar.gz"
-      sha256 "8d4c3dcea365dc391de76caf8af1ec6c68bc021aeda09809137d50222836a603"
+      url "https://github.com/digitable-lol/flang/releases/download/v0.9.6/flang-package-0.9.6-linux-x86_64.tar.gz"
+      sha256 "bee5f705606705e62d32465b694cfc5771cea4364a644f251cfc6128afc73d74"
     end
   end
 
